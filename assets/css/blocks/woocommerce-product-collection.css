@@ -1,0 +1,192 @@
+/* Product card polish – loaded only when a Product Collection block is on the page. */
+.wp-block-woocommerce-product-collection .wc-block-product {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: .35rem;
+}
+.wp-block-woocommerce-product-collection .wc-block-components-product-image img {
+	aspect-ratio: var(--cartiva-card-ratio, 1 / 1);
+	object-fit: cover;
+	transition: transform .45s ease;
+}
+.wp-block-woocommerce-product-collection .wc-block-components-product-image {
+	overflow: hidden;
+	border-radius: var(--wp--custom--radius--md);
+	background: var(--wp--preset--color--surface);
+}
+.wp-block-woocommerce-product-collection .wc-block-product:hover .wc-block-components-product-image img {
+	transform: scale(1.04);
+}
+.wp-block-woocommerce-product-collection .wp-block-post-title {
+	margin-top: .5rem;
+}
+.wp-block-woocommerce-product-collection .wp-block-post-title a {
+	text-decoration: none;
+}
+.wp-block-woocommerce-product-collection .wc-block-components-product-button {
+	margin-top: auto;
+}
+.wp-block-woocommerce-product-collection del {
+	color: var(--wp--preset--color--muted);
+	font-weight: 400;
+}
+.wp-block-woocommerce-product-collection ins {
+	color: var(--wp--preset--color--accent);
+	text-decoration: none;
+}
+
+/* Shop sidebar: sticky on desktop, collapses above products on mobile. */
+@media (min-width: 782px) {
+	.cartiva-shop-sidebar {
+		position: sticky;
+		top: calc(var(--wp-admin--admin-bar--height, 0px) + 6rem);
+	}
+}
+
+/* Card add-to-cart button */
+.wp-block-woocommerce-product-collection .wc-block-components-product-button .wp-block-button__link {
+	box-sizing: border-box;
+	width: 100%;
+	padding: .7em 1em;
+	border-radius: var(--wp--custom--radius--sm);
+	background: var(--wp--preset--color--surface);
+	color: var(--wp--preset--color--contrast);
+	box-shadow: inset 0 0 0 1px var(--wp--preset--color--border);
+	transition: background-color .2s ease, color .2s ease, box-shadow .2s ease;
+}
+.wp-block-woocommerce-product-collection .wc-block-product:hover .wc-block-components-product-button .wp-block-button__link,
+.wp-block-woocommerce-product-collection .wc-block-components-product-button .wp-block-button__link:focus-visible {
+	background: var(--wp--preset--color--contrast);
+	color: var(--wp--preset--color--base);
+	box-shadow: none;
+}
+.wp-block-woocommerce-product-collection .wc-block-components-product-button .added_to_cart {
+	margin-top: .35rem;
+	font-size: var(--wp--preset--font-size--x-small);
+	font-weight: 600;
+}
+
+/* Sale badge */
+.wp-block-woocommerce-product-collection .wc-block-components-product-sale-badge {
+	top: .6rem !important;
+	inset-inline-start: .6rem !important;
+	padding: .2rem .6rem;
+	letter-spacing: .02em;
+	text-transform: uppercase;
+}
+
+/* Rating stars */
+.wp-block-woocommerce-product-collection .wc-block-components-product-rating__stars { color: #f5a623; }
+
+/* Shop toolbar */
+.wp-block-woocommerce-product-results-count {
+	color: var(--wp--preset--color--muted);
+	font-size: var(--wp--preset--font-size--small);
+}
+.wp-block-woocommerce-product-results-count p { margin: 0; }
+
+/* ---------- Cartiva Settings: card styles (Appearance > Cartiva Settings) ---------- */
+.cartiva-cards-bordered .wp-block-woocommerce-product-collection .wc-block-product {
+	padding: .75rem;
+	border: 1px solid var(--wp--preset--color--border);
+	border-radius: var(--wp--custom--radius--md);
+	background: var(--wp--preset--color--base);
+	transition: border-color .2s ease, box-shadow .2s ease;
+}
+.cartiva-cards-bordered .wp-block-woocommerce-product-collection .wc-block-product:hover {
+	border-color: transparent;
+	box-shadow: var(--wp--preset--shadow--soft);
+}
+.cartiva-cards-boxed .wp-block-woocommerce-product-collection .wc-block-product {
+	padding: .75rem .75rem 1rem;
+	border-radius: var(--wp--custom--radius--lg);
+	background: var(--wp--preset--color--surface);
+}
+.cartiva-cards-boxed .wp-block-woocommerce-product-collection .wc-block-components-product-image {
+	background: var(--wp--preset--color--base);
+}
+.cartiva-cards-boxed .wp-block-woocommerce-product-collection .wc-block-components-product-button .wp-block-button__link {
+	background: var(--wp--preset--color--base);
+}
+@media (hover: hover) {
+	.cartiva-cards-hover-button .wp-block-woocommerce-product-collection .wc-block-components-product-button {
+		opacity: 0;
+		transform: translateY(6px);
+		transition: opacity .2s ease, transform .2s ease;
+	}
+	.cartiva-cards-hover-button .wp-block-woocommerce-product-collection .wc-block-product:is(:hover, :focus-within) .wc-block-components-product-button {
+		opacity: 1;
+		transform: none;
+	}
+}
+.cartiva-sale-badge-square .wc-block-components-product-sale-badge { border-radius: var(--wp--custom--radius--sm) !important; }
+.cartiva-no-hover-motion .wp-block-woocommerce-product-collection .wc-block-product:hover .wc-block-components-product-image img { transform: none; }
+
+/* ---------- Product carousel (class "cartiva-product-carousel") ---------- */
+.cartiva-product-carousel .wc-block-product-template {
+	display: grid !important;
+	grid-auto-flow: column;
+	grid-auto-columns: calc((100% - 3 * 1.25rem) / 4);
+	grid-template-columns: none !important;
+	gap: 1.25rem !important;
+	overflow-x: auto;
+	overscroll-behavior-x: contain;
+	scroll-snap-type: x mandatory;
+	scroll-behavior: smooth;
+	scrollbar-width: none;
+	padding-bottom: .25rem;
+}
+.cartiva-product-carousel .wc-block-product-template::-webkit-scrollbar { display: none; }
+.cartiva-product-carousel .wc-block-product-template > * {
+	width: auto !important;
+	margin: 0 !important;
+	scroll-snap-align: start;
+}
+@media (max-width: 1080px) {
+	.cartiva-product-carousel .wc-block-product-template { grid-auto-columns: calc((100% - 2 * 1.25rem) / 3); }
+}
+@media (max-width: 781px) {
+	.cartiva-product-carousel .wc-block-product-template { grid-auto-columns: 70%; }
+}
+.cartiva-product-carousel > .cartiva-carousel__controls {
+	justify-content: flex-end;
+	margin-top: 1rem;
+}
+
+/* Compact product lists (Products: three lists) */
+.cartiva-list-heading {
+	margin-bottom: var(--wp--preset--spacing--30);
+	padding-bottom: .75rem;
+	border-bottom: 2px solid var(--wp--preset--color--contrast);
+}
+.cartiva-product-list .wc-block-product-template {
+	display: grid !important;
+	grid-template-columns: 1fr !important;
+	gap: 1rem !important;
+}
+.cartiva-product-list .wc-block-product { margin: 0; text-align: start; }
+.cartiva-mini-product { align-items: center; }
+.cartiva-mini-product .wc-block-components-product-image {
+	flex: 0 0 84px;
+	width: 84px !important;
+	margin: 0 !important;
+	border-radius: var(--wp--custom--radius--sm, 10px);
+	overflow: hidden;
+}
+.cartiva-mini-product .wc-block-components-product-image img { aspect-ratio: 1; object-fit: cover; }
+.cartiva-mini-product .wp-block-post-title,
+.cartiva-mini-product .wc-block-components-product-price,
+.cartiva-mini-product .wc-block-components-product-rating { margin: 0 !important; text-align: start; }
+.cartiva-mini-product .wc-block-components-product-rating__container { justify-content: flex-start; }
+
+/* Large two-column cards (Products: large cards) */
+.cartiva-products-large .wc-block-product > .wp-block-group { align-items: flex-start; }
+.cartiva-products-large .wc-block-product .wp-block-post-excerpt { margin-top: 0; }
+.cartiva-products-large .wc-block-components-product-image img { aspect-ratio: 4 / 3; object-fit: cover; }
+.cartiva-products-large .wc-block-product,
+.cartiva-products-large .wc-block-product .wp-block-post-title { text-align: start; }
+.cartiva-products-large .wc-block-components-product-button { align-items: flex-start; }
+@media (max-width: 600px) {
+	.cartiva-products-large .wc-block-product-template { grid-template-columns: 1fr !important; }
+}

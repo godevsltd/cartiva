@@ -1,0 +1,2970 @@
+# Copyright (C) 2026 godevs
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Cartiva 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/cartiva\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: cartiva\n"
+
+#: patterns/funnel-downsell.php:18
+msgid "How about this instead?"
+msgstr ""
+
+#: patterns/funnel-downsell.php:21
+msgid "A smaller offer at an even better price, added to the same order with one click."
+msgstr ""
+
+#: patterns/funnel-thankyou.php:18
+msgid "Thank you, your order is placed!"
+msgstr ""
+
+#: patterns/funnel-thankyou.php:21
+msgid "We will call you soon to confirm it. Keep your phone close."
+msgstr ""
+
+#. translators: %s: number of orders.
+#: patterns/funnel-thankyou.php:35 patterns/template-order-confirmation.php:54 inc/woocommerce.php:139
+msgid "Continue shopping"
+msgstr ""
+
+#: patterns/newsletter-dark.php:18
+msgid "Newsletter"
+msgstr ""
+
+#: patterns/newsletter-dark.php:21
+msgid "Good things, delivered weekly"
+msgstr ""
+
+#: patterns/newsletter-dark.php:24
+msgid "New products, restocks and members-only deals. No spam, ever."
+msgstr ""
+
+#: patterns/newsletter-dark.php:29 patterns/footer-newsletter.php:31 patterns/newsletter.php:26 patterns/newsletter-split.php:50
+msgid "Subscribe"
+msgstr ""
+
+#: patterns/starter-furniture.php:16
+msgid "The living room edit"
+msgstr ""
+
+#: patterns/starter-furniture.php:17
+msgid "Made for slow living."
+msgstr ""
+
+#: patterns/starter-furniture.php:18
+msgid "Solid wood furniture and handmade decor, built to be lived with and loved for years."
+msgstr ""
+
+#: patterns/starter-furniture.php:19
+msgid "Explore furniture"
+msgstr ""
+
+#: patterns/starter-furniture.php:21
+msgid "Wooden sofa on a warm background"
+msgstr ""
+
+#: patterns/starter-furniture.php:27 patterns/starter-fashion.php:27 patterns/category-auto.php:21 patterns/category-circles.php:26 patterns/starter-electronics.php:27 patterns/category-grid.php:26 patterns/starter-grocery.php:27 patterns/category-carousel.php:28
+msgid "Shop by category"
+msgstr ""
+
+#: patterns/starter-furniture.php:29
+msgid "Living room"
+msgstr ""
+
+#: patterns/starter-furniture.php:30
+msgid "Bedroom"
+msgstr ""
+
+#: patterns/starter-furniture.php:31
+msgid "Dining"
+msgstr ""
+
+#: patterns/starter-furniture.php:32
+msgid "Decor"
+msgstr ""
+
+#: patterns/starter-furniture.php:39 patterns/hero-centered.php:18 patterns/footer-dark.php:41 patterns/products-lists.php:25 patterns/footer.php:41 patterns/new-arrivals.php:23
+msgid "New arrivals"
+msgstr ""
+
+#: patterns/starter-furniture.php:50
+msgid "Designer picks"
+msgstr ""
+
+#: patterns/hero-centered.php:18
+msgid "Welcome to the store"
+msgstr ""
+
+#: patterns/hero-centered.php:18
+msgid "Find something you will love."
+msgstr ""
+
+#: patterns/hero-centered.php:18
+msgid "Thoughtfully designed products for every day, delivered fast with free returns."
+msgstr ""
+
+#: patterns/hero-centered.php:18 patterns/starter-grocery.php:19
+msgid "Start shopping"
+msgstr ""
+
+#: patterns/footer-dark.php:22 patterns/footer.php:22
+msgid "Thoughtfully made products, delivered fast. Built with Cartiva — a free, lightweight block theme for WooCommerce."
+msgstr ""
+
+#: patterns/footer-dark.php:38 patterns/footer-centered.php:27 patterns/footer.php:38 patterns/footer-simple.php:20 inc/settings.php:131 inc/store-features.php:223
+msgid "Shop"
+msgstr ""
+
+#: patterns/footer-dark.php:42 patterns/products-lists.php:50 patterns/footer.php:42 patterns/best-sellers.php:19
+msgid "Best sellers"
+msgstr ""
+
+#: patterns/footer-dark.php:43 patterns/category-pills.php:27 patterns/footer.php:43 patterns/hero-minimal.php:14 inc/header.php:212
+msgid "Sale"
+msgstr ""
+
+#: patterns/footer-dark.php:51 patterns/footer.php:51 patterns/contact-faq.php:27 patterns/page-faq.php:16
+msgid "Help"
+msgstr ""
+
+#: patterns/footer-dark.php:54 patterns/footer-centered.php:30 patterns/footer.php:54 patterns/footer-simple.php:21
+msgid "Shipping"
+msgstr ""
+
+#: patterns/footer-dark.php:55 patterns/page-terms.php:48 patterns/footer.php:55 patterns/footer-simple.php:22
+msgid "Returns"
+msgstr ""
+
+#: patterns/footer-dark.php:56 patterns/page-terms.php:54 patterns/footer-centered.php:31 patterns/footer.php:56 patterns/page-contact.php:18 patterns/footer-simple.php:23 patterns/contact-cards.php:17
+msgid "Contact"
+msgstr ""
+
+#: patterns/footer-dark.php:57 patterns/footer.php:57 inc/woocommerce.php:219 inc/header.php:44
+msgid "Track order"
+msgstr ""
+
+#: patterns/footer-dark.php:58 patterns/footer-centered.php:29 patterns/footer.php:58 patterns/landing-faq.php:23 patterns/page-help-center.php:29 functions.php:232
+msgid "FAQ"
+msgstr ""
+
+#: patterns/footer-dark.php:66 patterns/footer.php:66
+msgid "Company"
+msgstr ""
+
+#: patterns/footer-dark.php:69 patterns/footer-centered.php:28 patterns/footer.php:69
+msgid "About"
+msgstr ""
+
+#: patterns/footer-dark.php:70 patterns/template-home.php:15 patterns/footer.php:70
+msgid "Blog"
+msgstr ""
+
+#: patterns/footer-dark.php:71 patterns/landing-footer.php:28 patterns/footer.php:71
+msgid "Privacy"
+msgstr ""
+
+#. translators: 1: Current year, 2: Site name.
+#: patterns/footer-dark.php:89 patterns/landing-footer.php:23 patterns/footer.php:89 patterns/footer-simple.php:30
+msgid "© %1$s %2$s. All rights reserved."
+msgstr ""
+
+#. translators: %s: WordPress link.
+#: patterns/footer-dark.php:104 patterns/footer.php:104
+msgid "Designed with %s"
+msgstr ""
+
+#: patterns/footer-dark.php:105 patterns/footer-centered.php:52 patterns/footer.php:105
+msgid "https://wordpress.org"
+msgstr ""
+
+#: patterns/page-about.php:18
+msgid "Founded"
+msgstr ""
+
+#: patterns/page-about.php:19 patterns/about-stats.php:15
+msgid "Happy customers"
+msgstr ""
+
+#: patterns/page-about.php:20 patterns/about-stats.php:16
+msgid "Products designed in-house"
+msgstr ""
+
+#: patterns/page-about.php:21 patterns/about-stats.php:17
+msgid "Average review score"
+msgstr ""
+
+#: patterns/page-about.php:24
+msgid "About us"
+msgstr ""
+
+#: patterns/page-about.php:24
+msgid "Good things, made to last"
+msgstr ""
+
+#: patterns/page-about.php:24
+msgid "We started with one simple idea: everyday products should be beautiful, honest and built to be used for years."
+msgstr ""
+
+#: patterns/page-about.php:33
+msgid "Our studio"
+msgstr ""
+
+#: patterns/page-about.php:40 patterns/about-story.php:28
+msgid "Our story"
+msgstr ""
+
+#: patterns/page-about.php:43
+msgid "What began as a small workshop is now a team of designers, makers and friendly support people who care about every order."
+msgstr ""
+
+#: patterns/page-about.php:46
+msgid "We work directly with a handful of trusted makers, choose durable materials and keep our prices fair by selling only online. Every product is tested by our team before it reaches you."
+msgstr ""
+
+#: patterns/page-about.php:49
+msgid "Thank you for being part of the story."
+msgstr ""
+
+#: patterns/page-about.php:81 patterns/about-values.php:20
+msgid "What we stand for"
+msgstr ""
+
+#: patterns/page-about.php:86 patterns/about-values.php:25
+msgid "Quality first"
+msgstr ""
+
+#: patterns/page-about.php:86 patterns/about-values.php:25
+msgid "Durable materials and careful finishing, tested by our team before anything goes on sale."
+msgstr ""
+
+#: patterns/page-about.php:87 patterns/about-values.php:26
+msgid "Kinder to the planet"
+msgstr ""
+
+#: patterns/page-about.php:87
+msgid "Recycled packaging, carbon-neutral delivery and products designed to be repaired, not replaced."
+msgstr ""
+
+#: patterns/page-about.php:88 patterns/about-values.php:27
+msgid "People who care"
+msgstr ""
+
+#: patterns/page-about.php:88
+msgid "A real support team that knows the products and is happy to help before and after you buy."
+msgstr ""
+
+#: patterns/page-about.php:95
+msgid "Find something you will love"
+msgstr ""
+
+#: patterns/page-about.php:95
+msgid "Browse the full collection, with free shipping on orders over $50."
+msgstr ""
+
+#: patterns/page-about.php:95 patterns/hero-spotlight.php:52 patterns/hero.php:33 inc/pattern-helpers.php:150 inc/pattern-helpers.php:499
+msgid "Shop now"
+msgstr ""
+
+#: patterns/category-pills.php:15 patterns/starter-fashion.php:39 patterns/hero-minimal.php:14 inc/header.php:206
+msgid "New in"
+msgstr ""
+
+#: patterns/category-pills.php:16 patterns/category-list.php:15
+msgid "Clothing"
+msgstr ""
+
+#: patterns/category-pills.php:17 patterns/starter-fashion.php:31 patterns/category-list.php:16
+msgid "Shoes"
+msgstr ""
+
+#: patterns/category-pills.php:18
+msgid "Bags"
+msgstr ""
+
+#: patterns/category-pills.php:19
+msgid "Jewelry"
+msgstr ""
+
+#: patterns/category-pills.php:20 patterns/hero-banners.php:31 patterns/hero-slider-boxed.php:24 patterns/category-circles.php:15 patterns/hero-minimal.php:14 patterns/category-carousel.php:16 patterns/category-cards.php:17 patterns/category-mosaic.php:16
+msgid "Home"
+msgstr ""
+
+#: patterns/category-pills.php:21
+msgid "Kitchen"
+msgstr ""
+
+#: patterns/category-pills.php:22 patterns/category-list.php:19 inc/header.php:211
+msgid "Beauty"
+msgstr ""
+
+#: patterns/category-pills.php:23 patterns/category-circles.php:17 patterns/category-carousel.php:18 patterns/category-mosaic.php:17 inc/header.php:210
+msgid "Tech"
+msgstr ""
+
+#: patterns/category-pills.php:24
+msgid "Outdoor"
+msgstr ""
+
+#: patterns/category-pills.php:25
+msgid "Kids"
+msgstr ""
+
+#: patterns/category-pills.php:26 patterns/category-list.php:20
+msgid "Gifts"
+msgstr ""
+
+#: patterns/category-pills.php:33
+msgid "Popular right now"
+msgstr ""
+
+#: patterns/template-product-landing.php:50
+msgid "Details and reviews"
+msgstr ""
+
+#: patterns/brands.php:18
+msgid "Brands we carry"
+msgstr ""
+
+#: patterns/landing-footer.php:28 patterns/page-shipping-returns.php:22
+msgid "Shipping & returns"
+msgstr ""
+
+#: patterns/landing-footer.php:28 patterns/page-terms.php:16
+msgid "Terms & conditions"
+msgstr ""
+
+#: patterns/landing-footer.php:28 patterns/contact-faq.php:38 patterns/page-help-center.php:30 patterns/page-help-center.php:37 patterns/page-faq.php:55 inc/header.php:38
+msgid "Contact us"
+msgstr ""
+
+#: patterns/page-terms.php:16
+msgid "Legal"
+msgstr ""
+
+#: patterns/page-terms.php:16
+msgid "Please read these terms carefully before placing an order."
+msgstr ""
+
+#: patterns/page-terms.php:21
+msgid "Sample text: replace these sections with your store's own terms. This template is not legal advice."
+msgstr ""
+
+#. translators: 1: Section number, 2: Section title.
+#: patterns/page-terms.php:24 patterns/page-terms.php:30 patterns/page-terms.php:36 patterns/page-terms.php:42 patterns/page-terms.php:48 patterns/page-terms.php:54
+msgid "%1$d. %2$s"
+msgstr ""
+
+#: patterns/page-terms.php:24
+msgid "Overview"
+msgstr ""
+
+#: patterns/page-terms.php:27
+msgid "These terms apply to every purchase made on this website. By placing an order you agree to them."
+msgstr ""
+
+#: patterns/page-terms.php:30
+msgid "Orders"
+msgstr ""
+
+#: patterns/page-terms.php:33
+msgid "We confirm every order by email. We may decline or cancel an order if a product is unavailable or a price was shown in error, and will refund any payment in full."
+msgstr ""
+
+#: patterns/page-terms.php:36
+msgid "Prices and payment"
+msgstr ""
+
+#: patterns/page-terms.php:39
+msgid "Prices are shown in the store currency and include applicable taxes unless stated otherwise. Payment is taken when your order is placed."
+msgstr ""
+
+#: patterns/page-terms.php:42
+msgid "Delivery"
+msgstr ""
+
+#: patterns/page-terms.php:45
+msgid "Delivery times are estimates. Risk passes to you once the order has been delivered to the address you provided."
+msgstr ""
+
+#: patterns/page-terms.php:51
+msgid "You can return unused items within 30 days of delivery. See our Shipping & returns page for details."
+msgstr ""
+
+#: patterns/page-terms.php:57
+msgid "Questions about these terms? Contact us and we will be happy to help."
+msgstr ""
+
+#: patterns/starter-fashion.php:16
+msgid "Spring / Summer drop"
+msgstr ""
+
+#: patterns/starter-fashion.php:17
+msgid "Wear what feels like you."
+msgstr ""
+
+#: patterns/starter-fashion.php:18
+msgid "Effortless pieces in natural fabrics, designed to mix, match and last for seasons."
+msgstr ""
+
+#: patterns/starter-fashion.php:19 patterns/products-banner.php:39 patterns/hero-minimal.php:30 patterns/hero-slider.php:22 patterns/hero-mosaic.php:22
+msgid "Shop the collection"
+msgstr ""
+
+#: patterns/starter-fashion.php:21
+msgid "Dress on a pink background"
+msgstr ""
+
+#: patterns/starter-fashion.php:29 patterns/hero-banners.php:22 patterns/hero-minimal.php:14 patterns/category-cards.php:15 inc/header.php:207
+msgid "Women"
+msgstr ""
+
+#: patterns/starter-fashion.php:30 patterns/hero-minimal.php:14 patterns/category-cards.php:16 inc/header.php:208
+msgid "Men"
+msgstr ""
+
+#: patterns/starter-fashion.php:32 patterns/category-circles.php:20 patterns/starter-electronics.php:32 patterns/category-grid.php:16 patterns/category-carousel.php:21 patterns/category-mosaic.php:19
+msgid "Accessories"
+msgstr ""
+
+#: patterns/starter-fashion.php:50
+msgid "Most loved"
+msgstr ""
+
+#: patterns/template-single.php:24 patterns/template-single-product.php:39
+msgid "Tags: "
+msgstr ""
+
+#: patterns/faq.php:14
+msgid "How long does shipping take?"
+msgstr ""
+
+#: patterns/faq.php:14
+msgid "Most orders ship within 1–2 business days and arrive in 3–5 business days. You will receive a tracking link by email."
+msgstr ""
+
+#: patterns/faq.php:15 patterns/page-faq.php:40
+msgid "What is your return policy?"
+msgstr ""
+
+#: patterns/faq.php:15
+msgid "You can return unused items within 30 days of delivery for a full refund. Start a return from your account page."
+msgstr ""
+
+#: patterns/faq.php:16 patterns/page-faq.php:24
+msgid "Which payment methods do you accept?"
+msgstr ""
+
+#: patterns/faq.php:16
+msgid "We accept all major cards and popular digital wallets. Every payment is processed over an encrypted connection."
+msgstr ""
+
+#: patterns/faq.php:17 patterns/contact-faq.php:17
+msgid "Do you ship internationally?"
+msgstr ""
+
+#: patterns/faq.php:17
+msgid "Yes, we ship to most countries. Shipping costs and delivery times are shown at checkout."
+msgstr ""
+
+#: patterns/faq.php:23 patterns/page-faq.php:16
+msgid "Frequently asked questions"
+msgstr ""
+
+#: patterns/checkout-footer.php:16
+msgid "Encrypted payments · 30-day returns · Real human support"
+msgstr ""
+
+#: patterns/blog-carousel.php:21 patterns/blog-latest.php:20
+msgid "From the journal"
+msgstr ""
+
+#: patterns/blog-carousel.php:24 patterns/blog-minimal.php:23 patterns/blog-overlay.php:23 patterns/blog-magazine.php:23 patterns/blog-list.php:23 patterns/blog-featured.php:23 patterns/blog-latest.php:23
+msgid "All articles →"
+msgstr ""
+
+#: patterns/blog-carousel.php:38
+msgid "No posts yet."
+msgstr ""
+
+#: patterns/hero-banners.php:22
+msgid "Light layers for warm days"
+msgstr ""
+
+#: patterns/hero-banners.php:22
+msgid "Shop women"
+msgstr ""
+
+#: patterns/hero-banners.php:31
+msgid "Pieces made to stay"
+msgstr ""
+
+#: patterns/hero-banners.php:31 patterns/split-promo.php:15
+msgid "Shop home"
+msgstr ""
+
+#: patterns/landing-guarantee.php:19
+msgid "Money-back guarantee"
+msgstr ""
+
+#: patterns/landing-guarantee.php:19
+msgid "Full refund within 7 days if you are not happy."
+msgstr ""
+
+#: patterns/landing-guarantee.php:20
+msgid "Check before you pay"
+msgstr ""
+
+#: patterns/landing-guarantee.php:20
+msgid "Open the parcel, check the product, then pay."
+msgstr ""
+
+#: patterns/landing-guarantee.php:21
+msgid "Delivery everywhere"
+msgstr ""
+
+#: patterns/landing-guarantee.php:21
+msgid "We deliver to every city and district."
+msgstr ""
+
+#: patterns/landing-cta.php:17
+msgid "Last chance"
+msgstr ""
+
+#: patterns/landing-cta.php:20
+msgid "Ready to order?"
+msgstr ""
+
+#: patterns/landing-cta.php:23
+msgid "Stock is limited at this price. Order now and pay when it arrives."
+msgstr ""
+
+#: patterns/landing-cta.php:28 patterns/landing-hero.php:43
+msgid "Order now"
+msgstr ""
+
+#: patterns/product-carousel.php:19
+msgid "Trending now"
+msgstr ""
+
+#: patterns/about-values.php:17
+msgid "Our values"
+msgstr ""
+
+#: patterns/about-values.php:26
+msgid "Recycled packaging, carbon-neutral delivery and products designed to be repaired."
+msgstr ""
+
+#: patterns/about-values.php:27
+msgid "A real support team that knows every product and is happy to help."
+msgstr ""
+
+#: patterns/footer-centered.php:22
+msgid "Thoughtfully made products, delivered fast."
+msgstr ""
+
+#. translators: 1: Current year, 2: Site name, 3: WordPress link.
+#: patterns/footer-centered.php:49
+msgid "© %1$s %2$s. Designed with %3$s"
+msgstr ""
+
+#: patterns/category-list.php:15 patterns/category-carousel.php:17
+msgid "128 products"
+msgstr ""
+
+#: patterns/category-list.php:16 patterns/category-carousel.php:18
+msgid "64 products"
+msgstr ""
+
+#: patterns/category-list.php:17
+msgid "Bags & accessories"
+msgstr ""
+
+#: patterns/category-list.php:17 patterns/category-carousel.php:21
+msgid "92 products"
+msgstr ""
+
+#: patterns/category-list.php:18 patterns/hero-slider.php:25
+msgid "Home & living"
+msgstr ""
+
+#: patterns/category-list.php:18 patterns/category-carousel.php:16
+msgid "150 products"
+msgstr ""
+
+#: patterns/category-list.php:19 patterns/category-carousel.php:19
+msgid "47 products"
+msgstr ""
+
+#: patterns/category-list.php:20
+msgid "36 products"
+msgstr ""
+
+#: patterns/category-list.php:37
+msgid "Find what you need"
+msgstr ""
+
+#: patterns/template-order-confirmation.php:21
+msgid "Order details"
+msgstr ""
+
+#: patterns/template-order-confirmation.php:33
+msgid "Delivery address"
+msgstr ""
+
+#: patterns/template-order-confirmation.php:41
+msgid "Billing address"
+msgstr ""
+
+#: patterns/template-order-confirmation.php:57 patterns/page-shipping-returns.php:86
+msgid "Track your order"
+msgstr ""
+
+#: patterns/hidden-product-trust.php:15
+msgid "Free delivery"
+msgstr ""
+
+#: patterns/hidden-product-trust.php:15
+msgid "on orders over $50"
+msgstr ""
+
+#: patterns/hidden-product-trust.php:18
+msgid "30-day returns"
+msgstr ""
+
+#: patterns/hidden-product-trust.php:18
+msgid "no questions asked"
+msgstr ""
+
+#: patterns/hidden-product-trust.php:21 patterns/trust-badges.php:16
+msgid "Secure checkout"
+msgstr ""
+
+#: patterns/hidden-product-trust.php:21
+msgid "encrypted payments"
+msgstr ""
+
+#: patterns/blog-minimal.php:20
+msgid "Notes from the team"
+msgstr ""
+
+#: patterns/lookbook.php:14
+msgid "Look 01"
+msgstr ""
+
+#: patterns/lookbook.php:14
+msgid "Quiet layers"
+msgstr ""
+
+#: patterns/lookbook.php:14
+msgid "Soft neutrals and relaxed shapes for slow weekends."
+msgstr ""
+
+#: patterns/lookbook.php:15
+msgid "Look 02"
+msgstr ""
+
+#: patterns/lookbook.php:15
+msgid "Bold basics"
+msgstr ""
+
+#: patterns/lookbook.php:15
+msgid "Saturated colour on clean, everyday pieces."
+msgstr ""
+
+#: patterns/lookbook.php:24
+msgid "Lookbook"
+msgstr ""
+
+#: patterns/lookbook.php:27
+msgid "Styled for the season"
+msgstr ""
+
+#: patterns/lookbook.php:52
+msgid "Shop the look →"
+msgstr ""
+
+#: patterns/trust-badges.php:14
+msgid "Free shipping"
+msgstr ""
+
+#: patterns/trust-badges.php:14
+msgid "On all orders over $50."
+msgstr ""
+
+#: patterns/trust-badges.php:15 patterns/landing-benefits.php:27 patterns/funnel-checkout.php:37
+msgid "Easy returns"
+msgstr ""
+
+#: patterns/trust-badges.php:15
+msgid "30 days, no questions asked."
+msgstr ""
+
+#: patterns/trust-badges.php:16
+msgid "Encrypted payments, always."
+msgstr ""
+
+#: patterns/trust-badges.php:17 patterns/landing-benefits.php:28
+msgid "Real support"
+msgstr ""
+
+#: patterns/trust-badges.php:17
+msgid "Friendly humans, 7 days a week."
+msgstr ""
+
+#: patterns/about-timeline.php:14
+msgid "The first workshop"
+msgstr ""
+
+#: patterns/about-timeline.php:14
+msgid "We opened a tiny studio and sold our first ten products to friends."
+msgstr ""
+
+#: patterns/about-timeline.php:15
+msgid "Going online"
+msgstr ""
+
+#: patterns/about-timeline.php:15
+msgid "Our online store launched and orders started arriving from all over the country."
+msgstr ""
+
+#: patterns/about-timeline.php:16
+msgid "A growing team"
+msgstr ""
+
+#: patterns/about-timeline.php:16
+msgid "We moved into a bigger studio and welcomed designers, makers and support staff."
+msgstr ""
+
+#: patterns/about-timeline.php:17
+msgid "Today"
+msgstr ""
+
+#: patterns/about-timeline.php:17
+msgid "More than 120 products, 50,000 happy customers and the same simple idea."
+msgstr ""
+
+#: patterns/about-timeline.php:23
+msgid "Our journey"
+msgstr ""
+
+#: patterns/about-timeline.php:26
+msgid "How we got here"
+msgstr ""
+
+#: patterns/template-shop-sidebar.php:30 patterns/template-shop-sidebar.php:33
+msgid "Active filters"
+msgstr ""
+
+#: patterns/template-shop-sidebar.php:44
+msgid "Categories"
+msgstr ""
+
+#: patterns/template-shop-sidebar.php:50 patterns/template-shop-sidebar.php:53
+msgid "Price"
+msgstr ""
+
+#: patterns/template-shop-sidebar.php:61 patterns/template-shop-sidebar.php:64
+msgid "Availability"
+msgstr ""
+
+#: patterns/template-shop-sidebar.php:72 patterns/template-shop-sidebar.php:75
+msgid "Rating"
+msgstr ""
+
+#: patterns/template-shop-sidebar.php:115 patterns/template-shop.php:44 patterns/template-product-search.php:44
+msgid "No products were found matching your selection."
+msgstr ""
+
+#: patterns/hero-slider-boxed.php:21
+msgid "Just landed"
+msgstr ""
+
+#: patterns/hero-slider-boxed.php:21
+msgid "The new season edit is here."
+msgstr ""
+
+#: patterns/hero-slider-boxed.php:21
+msgid "Fresh colors, easy shapes and fabrics that feel good all day."
+msgstr ""
+
+#: patterns/hero-slider-boxed.php:21 patterns/hero-slider.php:19
+msgid "Shop new in"
+msgstr ""
+
+#: patterns/hero-slider-boxed.php:24
+msgid "Make every room feel calm."
+msgstr ""
+
+#: patterns/hero-slider-boxed.php:24
+msgid "Solid wood, soft linen and handmade ceramics."
+msgstr ""
+
+#: patterns/hero-slider-boxed.php:24 patterns/hero-slider.php:25
+msgid "Explore home"
+msgstr ""
+
+#: patterns/hero-slider-boxed.php:27
+msgid "Members"
+msgstr ""
+
+#: patterns/hero-slider-boxed.php:27
+msgid "Free delivery on every order."
+msgstr ""
+
+#: patterns/hero-slider-boxed.php:27
+msgid "Create an account and save on shipping, every time."
+msgstr ""
+
+#: patterns/hero-slider-boxed.php:27
+msgid "Join now"
+msgstr ""
+
+#: patterns/products-lists.php:75
+msgid "On sale"
+msgstr ""
+
+#: patterns/hero-sale.php:22
+msgid "-50%"
+msgstr ""
+
+#: patterns/hero-sale.php:29
+msgid "Season sale · This week only"
+msgstr ""
+
+#: patterns/hero-sale.php:32
+msgid "Up to half off hundreds of favorites."
+msgstr ""
+
+#: patterns/hero-sale.php:35
+msgid "Free shipping on every sale order. While stocks last."
+msgstr ""
+
+#: patterns/hero-sale.php:40 patterns/promo-banner.php:32
+msgid "Shop the sale"
+msgstr ""
+
+#: patterns/blog-overlay.php:20
+msgid "Read & get inspired"
+msgstr ""
+
+#: patterns/hidden-404.php:19
+msgid "This page wandered off"
+msgstr ""
+
+#: patterns/hidden-404.php:22
+msgid "The page you are looking for does not exist or has moved. Search the store or head back to somewhere familiar."
+msgstr ""
+
+#: patterns/hidden-404.php:24 patterns/template-search.php:15 patterns/hidden-no-results.php:15 inc/header.php:62 inc/header.php:112 inc/header.php:157 inc/header.php:188
+msgctxt "search label"
+msgid "Search"
+msgstr ""
+
+#: patterns/hidden-404.php:24
+msgctxt "search placeholder"
+msgid "What are you looking for?"
+msgstr ""
+
+#: patterns/hidden-404.php:24 patterns/template-search.php:15 patterns/hidden-no-results.php:15 inc/header.php:62 inc/header.php:112 inc/header.php:157 inc/header.php:188
+msgctxt "search button"
+msgid "Search"
+msgstr ""
+
+#: patterns/hidden-404.php:28
+msgid "Back to home"
+msgstr ""
+
+#: patterns/hidden-404.php:32
+msgid "Browse the shop"
+msgstr ""
+
+#: patterns/page-shipping-returns.php:17
+msgid "Start your return"
+msgstr ""
+
+#: patterns/page-shipping-returns.php:17
+msgid "Log in to your account or contact us with your order number within 30 days of delivery."
+msgstr ""
+
+#: patterns/page-shipping-returns.php:18
+msgid "Pack it up"
+msgstr ""
+
+#: patterns/page-shipping-returns.php:18
+msgid "Use the original packaging if you can, and include the return slip we send you."
+msgstr ""
+
+#: patterns/page-shipping-returns.php:19
+msgid "Get your refund"
+msgstr ""
+
+#: patterns/page-shipping-returns.php:19
+msgid "Once your parcel arrives, we refund the original payment method within 5 business days."
+msgstr ""
+
+#: patterns/page-shipping-returns.php:22
+msgid "Policies"
+msgstr ""
+
+#: patterns/page-shipping-returns.php:22
+msgid "Fast, tracked delivery and easy 30-day returns on every order."
+msgstr ""
+
+#: patterns/page-shipping-returns.php:27
+msgid "Shipping options"
+msgstr ""
+
+#: patterns/page-shipping-returns.php:30
+msgid "Method"
+msgstr ""
+
+#: patterns/page-shipping-returns.php:30
+msgid "Delivery time"
+msgstr ""
+
+#: patterns/page-shipping-returns.php:30
+msgid "Cost"
+msgstr ""
+
+#: patterns/page-shipping-returns.php:30
+msgid "Standard"
+msgstr ""
+
+#: patterns/page-shipping-returns.php:30
+msgid "3–5 business days"
+msgstr ""
+
+#: patterns/page-shipping-returns.php:30
+msgid "$4.95 · free over $50"
+msgstr ""
+
+#: patterns/page-shipping-returns.php:30
+msgid "Express"
+msgstr ""
+
+#: patterns/page-shipping-returns.php:30
+msgid "1–2 business days"
+msgstr ""
+
+#: patterns/page-shipping-returns.php:30
+msgid "$12.95"
+msgstr ""
+
+#: patterns/page-shipping-returns.php:30
+msgid "International"
+msgstr ""
+
+#: patterns/page-shipping-returns.php:30
+msgid "6–12 business days"
+msgstr ""
+
+#: patterns/page-shipping-returns.php:30
+msgid "Calculated at checkout"
+msgstr ""
+
+#: patterns/page-shipping-returns.php:33
+msgid "Orders placed before 2pm on business days ship the same day. You will receive a tracking link by email as soon as your order leaves our warehouse."
+msgstr ""
+
+#: patterns/page-shipping-returns.php:41
+msgid "Returns in three steps"
+msgstr ""
+
+#: patterns/page-shipping-returns.php:68
+msgid "Good to know"
+msgstr ""
+
+#: patterns/page-shipping-returns.php:73
+msgid "Items must be unused and in their original condition."
+msgstr ""
+
+#: patterns/page-shipping-returns.php:76
+msgid "Sale items can be returned for store credit."
+msgstr ""
+
+#: patterns/page-shipping-returns.php:79
+msgid "Faulty or damaged items are always replaced free of charge."
+msgstr ""
+
+#: patterns/page-shipping-returns.php:86
+msgid "Where is my order?"
+msgstr ""
+
+#: patterns/page-shipping-returns.php:86
+msgid "Check its status with your order ID and email."
+msgstr ""
+
+#: patterns/landing-offer.php:17
+msgid "Today only: free delivery and 30% off"
+msgstr ""
+
+#: patterns/landing-offer.php:20
+msgid "Order now →"
+msgstr ""
+
+#: patterns/blog-magazine.php:20
+msgid "The magazine"
+msgstr ""
+
+#: patterns/hero-cover.php:14
+msgid "Limited edition"
+msgstr ""
+
+#: patterns/hero-cover.php:14
+msgid "Designed to stand out."
+msgstr ""
+
+#: patterns/hero-cover.php:14
+msgid "A small-batch collection made with the best materials we could find."
+msgstr ""
+
+#: patterns/hero-cover.php:14
+msgid "Shop the drop"
+msgstr ""
+
+#: patterns/hero-cover.php:14
+msgid "Learn more"
+msgstr ""
+
+#: patterns/category-auto.php:24
+msgid "Updates automatically with your product categories and their images."
+msgstr ""
+
+#: patterns/category-circles.php:16 patterns/category-carousel.php:17
+msgid "Fashion"
+msgstr ""
+
+#: patterns/category-circles.php:18 patterns/category-grid.php:18 patterns/category-carousel.php:19 patterns/category-mosaic.php:18
+msgid "Wellness"
+msgstr ""
+
+#: patterns/category-circles.php:19 patterns/category-carousel.php:20
+msgid "Grocery"
+msgstr ""
+
+#: patterns/starter-electronics.php:16
+msgid "Just launched"
+msgstr ""
+
+#: patterns/starter-electronics.php:17 patterns/hero-spotlight.php:30
+msgid "Tech that keeps up with you."
+msgstr ""
+
+#: patterns/starter-electronics.php:18
+msgid "Laptops, tablets, audio and smart home gear with fast shipping and a two-year warranty."
+msgstr ""
+
+#: patterns/starter-electronics.php:19 patterns/split-promo.php:16
+msgid "Shop tech"
+msgstr ""
+
+#: patterns/starter-electronics.php:21
+msgid "Laptop and tablet on a blue background"
+msgstr ""
+
+#: patterns/starter-electronics.php:29
+msgid "Laptops & tablets"
+msgstr ""
+
+#: patterns/starter-electronics.php:30
+msgid "Audio"
+msgstr ""
+
+#: patterns/starter-electronics.php:31
+msgid "Smart home"
+msgstr ""
+
+#: patterns/starter-electronics.php:39
+msgid "Featured deals"
+msgstr ""
+
+#: patterns/starter-electronics.php:50
+msgid "Flash sale"
+msgstr ""
+
+#: patterns/starter-electronics.php:61 patterns/top-rated.php:19
+msgid "Top rated"
+msgstr ""
+
+#: patterns/footer-newsletter.php:21
+msgid "Join the list, get 10% off"
+msgstr ""
+
+#: patterns/footer-newsletter.php:24
+msgid "New drops, restocks and members-only deals, straight to your inbox."
+msgstr ""
+
+#: patterns/landing-steps.php:14
+msgid "Place your order"
+msgstr ""
+
+#: patterns/landing-steps.php:14
+msgid "Fill in your name, phone number and address. It takes one minute."
+msgstr ""
+
+#: patterns/landing-steps.php:15
+msgid "We confirm by phone"
+msgstr ""
+
+#: patterns/landing-steps.php:15
+msgid "Our team calls to confirm your order and delivery time."
+msgstr ""
+
+#: patterns/landing-steps.php:16
+msgid "Pay when it arrives"
+msgstr ""
+
+#: patterns/landing-steps.php:16
+msgid "Check the product at your door, then pay the courier."
+msgstr ""
+
+#: patterns/landing-steps.php:22
+msgid "3 easy steps"
+msgstr ""
+
+#: patterns/landing-steps.php:25
+msgid "How it works"
+msgstr ""
+
+#: patterns/page-contact.php:18
+msgid "We would love to hear from you"
+msgstr ""
+
+#: patterns/page-contact.php:18
+msgid "Questions about an order, a product or a partnership? Our team answers every message within one business day."
+msgstr ""
+
+#: patterns/page-contact.php:25 patterns/contact-cards.php:25
+msgid "Email us"
+msgstr ""
+
+#: patterns/page-contact.php:25 patterns/contact-cards.php:25 patterns/contact-split.php:14
+msgid "hello@example.com"
+msgstr ""
+
+#: patterns/page-contact.php:25 patterns/contact-cards.php:25
+msgid "Send an email →"
+msgstr ""
+
+#: patterns/page-contact.php:26 patterns/contact-support.php:37 patterns/contact-cards.php:26
+msgid "Call us"
+msgstr ""
+
+#: patterns/page-contact.php:26 patterns/contact-cards.php:26
+msgid "+1 (555) 010-2030 · Mon–Fri, 9am–6pm"
+msgstr ""
+
+#: patterns/page-contact.php:26 patterns/contact-cards.php:26
+msgid "Call now →"
+msgstr ""
+
+#: patterns/page-contact.php:27 patterns/contact-cards.php:27
+msgid "Visit the studio"
+msgstr ""
+
+#: patterns/page-contact.php:27
+msgid "12 Market Street, Springfield · Sat 10am–4pm"
+msgstr ""
+
+#: patterns/page-contact.php:28 patterns/contact-cards.php:28
+msgid "Order help"
+msgstr ""
+
+#: patterns/page-contact.php:28 patterns/contact-cards.php:28
+msgid "Track an order, start a return or change an address."
+msgstr ""
+
+#: patterns/page-contact.php:28 patterns/contact-cards.php:28
+msgid "Track your order →"
+msgstr ""
+
+#: patterns/page-contact.php:44
+msgid "Send us a message"
+msgstr ""
+
+#: patterns/page-contact.php:47
+msgid "Tell us your order number if you have one, and we will get back to you with everything we can find."
+msgstr ""
+
+#: patterns/page-contact.php:52
+msgid "Replies within one business day"
+msgstr ""
+
+#: patterns/page-contact.php:55
+msgid "Real people, no bots"
+msgstr ""
+
+#: patterns/page-contact.php:58
+msgid "Help in English and Spanish"
+msgstr ""
+
+#: patterns/page-contact.php:65
+msgid "Write to us"
+msgstr ""
+
+#: patterns/page-contact.php:78
+msgid "Opening hours"
+msgstr ""
+
+#: patterns/page-contact.php:81
+msgid "Monday – Friday"
+msgstr ""
+
+#: patterns/page-contact.php:81
+msgid "9:00 – 18:00"
+msgstr ""
+
+#: patterns/page-contact.php:81
+msgid "Saturday"
+msgstr ""
+
+#: patterns/page-contact.php:81
+msgid "10:00 – 16:00"
+msgstr ""
+
+#: patterns/page-contact.php:81
+msgid "Sunday"
+msgstr ""
+
+#: patterns/page-contact.php:81
+msgid "Closed"
+msgstr ""
+
+#: patterns/page-contact.php:88
+msgid "Quick answers"
+msgstr ""
+
+#: patterns/page-contact.php:91 patterns/landing-faq.php:14 patterns/contact-faq.php:14 patterns/page-faq.php:32
+msgid "How long does delivery take?"
+msgstr ""
+
+#: patterns/page-contact.php:93
+msgid "Most orders arrive in 3–5 business days."
+msgstr ""
+
+#: patterns/page-contact.php:98 patterns/contact-faq.php:15
+msgid "Can I change my order?"
+msgstr ""
+
+#: patterns/page-contact.php:100
+msgid "Yes, until it ships. Email us with your order number as soon as possible."
+msgstr ""
+
+#: patterns/page-contact.php:105
+msgid "See all FAQs →"
+msgstr ""
+
+#: patterns/split-promo.php:15
+msgid "The home edit"
+msgstr ""
+
+#: patterns/split-promo.php:15
+msgid "Warm textures for cosy spaces."
+msgstr ""
+
+#: patterns/split-promo.php:16
+msgid "Tech that fits"
+msgstr ""
+
+#: patterns/split-promo.php:16
+msgid "Smart gear for every day."
+msgstr ""
+
+#: patterns/landing-benefits.php:17
+msgid "Benefits"
+msgstr ""
+
+#: patterns/landing-benefits.php:20
+msgid "Why customers love it"
+msgstr ""
+
+#: patterns/landing-benefits.php:25
+msgid "Premium quality"
+msgstr ""
+
+#: patterns/landing-benefits.php:25
+msgid "Made from durable materials and checked by hand before it ships."
+msgstr ""
+
+#: patterns/landing-benefits.php:26 patterns/funnel-checkout.php:36
+msgid "Fast delivery"
+msgstr ""
+
+#: patterns/landing-benefits.php:26
+msgid "At your door in 2-3 days, with tracking on every order."
+msgstr ""
+
+#: patterns/landing-benefits.php:27
+msgid "Not happy? Return it within 7 days for a full refund."
+msgstr ""
+
+#: patterns/landing-benefits.php:28
+msgid "Call or message us any day. A real person answers."
+msgstr ""
+
+#: patterns/template-track-order.php:20
+msgid "Check the status of your order at any time, no account needed."
+msgstr ""
+
+#: patterns/on-sale.php:19
+msgid "On sale now"
+msgstr ""
+
+#: patterns/category-grid.php:15 inc/header.php:209
+msgid "Home & Living"
+msgstr ""
+
+#: patterns/category-grid.php:17
+msgid "Tech & Gadgets"
+msgstr ""
+
+#: patterns/category-grid.php:29 patterns/new-arrivals.php:26 patterns/products-large.php:27 inc/pattern-helpers.php:109
+msgid "View all"
+msgstr ""
+
+#: patterns/products-banner.php:31
+msgid "Collection"
+msgstr ""
+
+#: patterns/products-banner.php:34
+msgid "Bold basics for every day"
+msgstr ""
+
+#: patterns/products-banner.php:55
+msgid "Featured in this collection"
+msgstr ""
+
+#: patterns/checkout-header.php:28
+msgid "🔒 Secure checkout"
+msgstr ""
+
+#: patterns/checkout-header.php:31
+msgid "← Back to cart"
+msgstr ""
+
+#: patterns/landing-faq.php:14
+msgid "Most orders arrive in 2-3 days in the city and 3-5 days elsewhere."
+msgstr ""
+
+#: patterns/landing-faq.php:15
+msgid "Can I pay on delivery?"
+msgstr ""
+
+#: patterns/landing-faq.php:15
+msgid "Yes. Pay the courier when the product arrives. Other payment methods are shown at checkout."
+msgstr ""
+
+#: patterns/landing-faq.php:16
+msgid "What if I do not like it?"
+msgstr ""
+
+#: patterns/landing-faq.php:16
+msgid "Return it within 7 days in its original condition for a full refund."
+msgstr ""
+
+#: patterns/landing-faq.php:17
+msgid "How do I know my order is confirmed?"
+msgstr ""
+
+#: patterns/landing-faq.php:17
+msgid "We call or message you after you order, and you can track it any time on the Track order page."
+msgstr ""
+
+#: patterns/landing-faq.php:26
+msgid "Questions before you order"
+msgstr ""
+
+#: patterns/contact-faq.php:14
+msgid "Most orders arrive within 3–5 business days."
+msgstr ""
+
+#: patterns/contact-faq.php:15
+msgid "Yes, until it ships. Contact us with your order number as soon as possible."
+msgstr ""
+
+#: patterns/contact-faq.php:16
+msgid "How do returns work?"
+msgstr ""
+
+#: patterns/contact-faq.php:16
+msgid "Return unused items within 30 days for a full refund."
+msgstr ""
+
+#: patterns/contact-faq.php:17
+msgid "Yes, to most countries. Costs and times are shown at checkout."
+msgstr ""
+
+#: patterns/contact-faq.php:30
+msgid "Questions? Start here."
+msgstr ""
+
+#: patterns/contact-faq.php:33
+msgid "Quick answers to the questions we hear most. Still stuck? Our team is one message away."
+msgstr ""
+
+#: patterns/template-single-product.php:38
+msgid "Category: "
+msgstr ""
+
+#: patterns/template-single-product.php:56
+msgid "You may also like"
+msgstr ""
+
+#: patterns/newsletter.php:18 patterns/newsletter-inline.php:22
+msgid "Get 10% off your first order"
+msgstr ""
+
+#: patterns/newsletter.php:21
+msgid "Join our newsletter for early access to new drops, restocks and members-only deals."
+msgstr ""
+
+#: patterns/page-help-center.php:18 inc/header.php:44
+msgid "Help center"
+msgstr ""
+
+#: patterns/page-help-center.php:18
+msgid "How can we help?"
+msgstr ""
+
+#: patterns/page-help-center.php:18
+msgid "Find answers, follow your order or get in touch with our team."
+msgstr ""
+
+#: patterns/page-help-center.php:25
+msgid "Track an order"
+msgstr ""
+
+#: patterns/page-help-center.php:25
+msgid "See where your parcel is with your order ID and email."
+msgstr ""
+
+#: patterns/page-help-center.php:25
+msgid "Track order →"
+msgstr ""
+
+#: patterns/page-help-center.php:26 patterns/page-faq.php:30
+msgid "Shipping & delivery"
+msgstr ""
+
+#: patterns/page-help-center.php:26
+msgid "Delivery options, times and costs."
+msgstr ""
+
+#: patterns/page-help-center.php:26
+msgid "Shipping info →"
+msgstr ""
+
+#: patterns/page-help-center.php:27 patterns/page-faq.php:38
+msgid "Returns & refunds"
+msgstr ""
+
+#: patterns/page-help-center.php:27
+msgid "Start a return and learn how refunds work."
+msgstr ""
+
+#: patterns/page-help-center.php:27
+msgid "Returns policy →"
+msgstr ""
+
+#: patterns/page-help-center.php:28
+msgid "My account"
+msgstr ""
+
+#: patterns/page-help-center.php:28
+msgid "Orders, addresses, password and account details."
+msgstr ""
+
+#: patterns/page-help-center.php:28
+msgid "Go to my account →"
+msgstr ""
+
+#: patterns/page-help-center.php:29
+msgid "Quick answers to the most common questions."
+msgstr ""
+
+#: patterns/page-help-center.php:29
+msgid "Read the FAQ →"
+msgstr ""
+
+#: patterns/page-help-center.php:30
+msgid "Email, phone and opening hours."
+msgstr ""
+
+#: patterns/page-help-center.php:30
+msgid "Get in touch →"
+msgstr ""
+
+#: patterns/page-help-center.php:37
+msgid "Can't find what you need?"
+msgstr ""
+
+#: patterns/page-help-center.php:37
+msgid "Send us a message and we will get back to you within one business day."
+msgstr ""
+
+#: patterns/contact-locations.php:14
+msgid "Springfield"
+msgstr ""
+
+#: patterns/contact-locations.php:14
+msgid "12 Market Street"
+msgstr ""
+
+#: patterns/contact-locations.php:14
+msgid "Mon–Sat 10:00–18:00"
+msgstr ""
+
+#: patterns/contact-locations.php:15
+msgid "Riverside"
+msgstr ""
+
+#: patterns/contact-locations.php:15
+msgid "48 Harbor Road"
+msgstr ""
+
+#: patterns/contact-locations.php:15
+msgid "Mon–Sat 10:00–19:00"
+msgstr ""
+
+#: patterns/contact-locations.php:16
+msgid "Hillcrest"
+msgstr ""
+
+#: patterns/contact-locations.php:16
+msgid "7 Garden Lane"
+msgstr ""
+
+#: patterns/contact-locations.php:16
+msgid "Tue–Sun 11:00–17:00"
+msgstr ""
+
+#: patterns/contact-locations.php:22
+msgid "Locations"
+msgstr ""
+
+#: patterns/contact-locations.php:25
+msgid "Visit our stores"
+msgstr ""
+
+#: patterns/hero-spotlight.php:15
+msgid "All-day battery life"
+msgstr ""
+
+#: patterns/hero-spotlight.php:16
+msgid "Fast wireless charging"
+msgstr ""
+
+#: patterns/hero-spotlight.php:17
+msgid "Free 2-year warranty"
+msgstr ""
+
+#: patterns/hero-spotlight.php:27
+msgid "New launch"
+msgstr ""
+
+#: patterns/hero-spotlight.php:33
+msgid "Our thinnest, lightest devices yet, built for work, play and everything in between."
+msgstr ""
+
+#: patterns/hero-spotlight.php:47
+msgid "$499"
+msgstr ""
+
+#: patterns/landing-header.php:28
+msgid "✓ Cash on delivery"
+msgstr ""
+
+#: patterns/landing-header.php:31
+msgid "Call to order:"
+msgstr ""
+
+#: patterns/starter-grocery.php:16
+msgid "Fresh every morning"
+msgstr ""
+
+#: patterns/starter-grocery.php:17
+msgid "Groceries delivered in an hour."
+msgstr ""
+
+#: patterns/starter-grocery.php:18
+msgid "Seasonal produce, pantry staples and local favourites, picked fresh and brought to your door."
+msgstr ""
+
+#: patterns/starter-grocery.php:21
+msgid "Fresh fruit on a green background"
+msgstr ""
+
+#: patterns/starter-grocery.php:29
+msgid "Fruit & veg"
+msgstr ""
+
+#: patterns/starter-grocery.php:30
+msgid "Bakery"
+msgstr ""
+
+#: patterns/starter-grocery.php:31
+msgid "Dairy & eggs"
+msgstr ""
+
+#: patterns/starter-grocery.php:32
+msgid "Pantry"
+msgstr ""
+
+#: patterns/starter-grocery.php:39
+msgid "This week's offers"
+msgstr ""
+
+#: patterns/starter-grocery.php:50
+msgid "Customer favourites"
+msgstr ""
+
+#: patterns/hero-minimal.php:19
+msgid "Spring / Summer"
+msgstr ""
+
+#: patterns/hero-minimal.php:22
+msgid "Less, but better."
+msgstr ""
+
+#: patterns/hero-minimal.php:25
+msgid "A small collection of things we love, made well and priced fairly."
+msgstr ""
+
+#: patterns/about-stats.php:14
+msgid "Founded in a small studio"
+msgstr ""
+
+#: patterns/blog-list.php:20
+msgid "Latest articles"
+msgstr ""
+
+#: patterns/featured-products.php:19 patterns/products-large.php:24
+msgid "Featured picks"
+msgstr ""
+
+#: patterns/promo-banner.php:22
+msgid "Up to 40% off"
+msgstr ""
+
+#: patterns/promo-banner.php:25
+msgid "Our biggest seasonal sale. Limited stock — while it lasts."
+msgstr ""
+
+#: patterns/blog-featured.php:20
+msgid "Stories & guides"
+msgstr ""
+
+#: patterns/contact-support.php:21
+msgid "Support"
+msgstr ""
+
+#: patterns/contact-support.php:24
+msgid "Need a hand? We are here."
+msgstr ""
+
+#: patterns/contact-support.php:27
+msgid "Real people, quick answers: we reply within one business day."
+msgstr ""
+
+#: patterns/contact-support.php:34
+msgid "Email support"
+msgstr ""
+
+#: patterns/landing-comparison.php:14
+msgid "Quality checked before shipping"
+msgstr ""
+
+#: patterns/landing-comparison.php:15
+msgid "Cash on delivery"
+msgstr ""
+
+#: patterns/landing-comparison.php:16
+msgid "7-day returns"
+msgstr ""
+
+#: patterns/landing-comparison.php:17
+msgid "Delivery in 2-3 days"
+msgstr ""
+
+#: patterns/landing-comparison.php:17
+msgid "5-7 days"
+msgstr ""
+
+#: patterns/landing-comparison.php:18
+msgid "Support every day"
+msgstr ""
+
+#: patterns/landing-comparison.php:24
+msgid "The difference"
+msgstr ""
+
+#: patterns/landing-comparison.php:27
+msgid "Why choose us"
+msgstr ""
+
+#: patterns/landing-comparison.php:30
+msgid "What you get"
+msgstr ""
+
+#: patterns/landing-comparison.php:30
+msgid "Us"
+msgstr ""
+
+#: patterns/landing-comparison.php:30
+msgid "Others"
+msgstr ""
+
+#: patterns/page-track-order.php:18
+msgid "Where do I find my order ID?"
+msgstr ""
+
+#: patterns/page-track-order.php:18
+msgid "It is in your order confirmation email, next to \"Order #\"."
+msgstr ""
+
+#: patterns/page-track-order.php:19
+msgid "Have an account?"
+msgstr ""
+
+#: patterns/page-track-order.php:19
+msgid "Log in to see every order and its tracking details in one place."
+msgstr ""
+
+#: patterns/page-track-order.php:20
+msgid "Still need help?"
+msgstr ""
+
+#: patterns/page-track-order.php:20
+msgid "Our support team is happy to check on your delivery for you."
+msgstr ""
+
+#: patterns/page-track-order.php:30
+msgid "Find your order"
+msgstr ""
+
+#: patterns/page-track-order.php:58
+msgid "Go to my account"
+msgstr ""
+
+#: patterns/hero-slider.php:19 patterns/category-mosaic.php:15
+msgid "New season"
+msgstr ""
+
+#: patterns/hero-slider.php:19 patterns/hero.php:25
+msgid "Everyday essentials, made to last."
+msgstr ""
+
+#: patterns/hero-slider.php:19
+msgid "Quality products at honest prices, with free returns on every order."
+msgstr ""
+
+#: patterns/hero-slider.php:19 patterns/hero.php:36
+msgid "Browse categories"
+msgstr ""
+
+#: patterns/hero-slider.php:22
+msgid "The edit"
+msgstr ""
+
+#: patterns/hero-slider.php:22
+msgid "Soft layers for slow weekends."
+msgstr ""
+
+#: patterns/hero-slider.php:22
+msgid "Natural fabrics and relaxed shapes in warm, easy colors."
+msgstr ""
+
+#: patterns/hero-slider.php:25
+msgid "Made for the way you live."
+msgstr ""
+
+#: patterns/hero-slider.php:25
+msgid "Solid wood furniture and handmade decor, delivered free."
+msgstr ""
+
+#: patterns/hero-slider.php:25
+msgid "See the lookbook"
+msgstr ""
+
+#: patterns/hero.php:22
+msgid "New season collection"
+msgstr ""
+
+#: patterns/hero.php:28
+msgid "Discover quality products at honest prices. Fast delivery, secure checkout and free returns on every order."
+msgstr ""
+
+#: patterns/hero.php:45
+msgid "Product arrangement on a soft background"
+msgstr ""
+
+#: patterns/category-carousel.php:20
+msgid "210 products"
+msgstr ""
+
+#: patterns/category-carousel.php:22
+msgid "Furniture"
+msgstr ""
+
+#: patterns/category-carousel.php:22
+msgid "58 products"
+msgstr ""
+
+#: patterns/funnel-checkout.php:18
+msgid "Complete your order"
+msgstr ""
+
+#: patterns/funnel-checkout.php:21
+msgid "Fill in your details below. You pay when the parcel arrives."
+msgstr ""
+
+#: patterns/funnel-checkout.php:35
+msgid "Pay on delivery"
+msgstr ""
+
+#: patterns/funnel-checkout.php:35
+msgid "Check the parcel first, then pay."
+msgstr ""
+
+#: patterns/funnel-checkout.php:36
+msgid "Delivered to your door in a few days."
+msgstr ""
+
+#: patterns/funnel-checkout.php:37
+msgid "Not happy? Return it within 7 days."
+msgstr ""
+
+#: patterns/category-cards.php:15
+msgid "Effortless everyday pieces"
+msgstr ""
+
+#: patterns/category-cards.php:16
+msgid "Bold basics and layers"
+msgstr ""
+
+#: patterns/category-cards.php:17
+msgid "Furniture and decor"
+msgstr ""
+
+#: patterns/category-cards.php:23
+msgid "Shop the collections"
+msgstr ""
+
+#: patterns/landing-hero.php:14
+msgid "Free delivery in 2-3 days"
+msgstr ""
+
+#: patterns/landing-hero.php:14
+msgid "Cash on delivery available"
+msgstr ""
+
+#: patterns/landing-hero.php:14
+msgid "7-day easy returns"
+msgstr ""
+
+#: patterns/landing-hero.php:23
+msgid "Limited offer: 30% off"
+msgstr ""
+
+#: patterns/landing-hero.php:26
+msgid "The one product your day was missing."
+msgstr ""
+
+#: patterns/landing-hero.php:29
+msgid "Say in one sentence what problem it solves and why it is better. Keep it short and clear."
+msgstr ""
+
+#: patterns/about-team.php:15 patterns/about-story.php:40
+msgid "Alex Morgan"
+msgstr ""
+
+#: patterns/about-team.php:15
+msgid "Founder & CEO"
+msgstr ""
+
+#: patterns/about-team.php:16
+msgid "Jamie Rivera"
+msgstr ""
+
+#: patterns/about-team.php:16
+msgid "Head of Design"
+msgstr ""
+
+#: patterns/about-team.php:17
+msgid "Sam Kim"
+msgstr ""
+
+#: patterns/about-team.php:17
+msgid "Operations"
+msgstr ""
+
+#: patterns/about-team.php:18
+msgid "Taylor Patel"
+msgstr ""
+
+#: patterns/about-team.php:18
+msgid "Customer Care"
+msgstr ""
+
+#: patterns/about-team.php:24
+msgid "The people"
+msgstr ""
+
+#: patterns/about-team.php:27
+msgid "Meet the team"
+msgstr ""
+
+#: patterns/newsletter-inline.php:25
+msgid "Plus early access to sales. Unsubscribe any time."
+msgstr ""
+
+#: patterns/newsletter-inline.php:32
+msgid "Sign me up"
+msgstr ""
+
+#: patterns/contact-cards.php:20
+msgid "Get in touch"
+msgstr ""
+
+#: patterns/contact-cards.php:27 patterns/contact-split.php:16
+msgid "12 Market Street, Springfield"
+msgstr ""
+
+#: patterns/newsletter-split.php:29
+msgid "Be the first to know"
+msgstr ""
+
+#: patterns/newsletter-split.php:32
+msgid "Sign up for new arrivals, exclusive offers and styling tips from our team."
+msgstr ""
+
+#: patterns/newsletter-split.php:37 patterns/newsletter-card.php:28
+msgid "10% off your first order"
+msgstr ""
+
+#: patterns/newsletter-split.php:40 patterns/newsletter-card.php:31
+msgid "Early access to new drops and sales"
+msgstr ""
+
+#: patterns/newsletter-split.php:43 patterns/newsletter-card.php:34
+msgid "One email a week, unsubscribe any time"
+msgstr ""
+
+#: patterns/hero-mosaic.php:22
+msgid "Spring collection"
+msgstr ""
+
+#: patterns/hero-mosaic.php:22
+msgid "Fresh looks for brighter days."
+msgstr ""
+
+#: patterns/hero-mosaic.php:22
+msgid "Light layers, bold colors and the essentials you will reach for all season."
+msgstr ""
+
+#: patterns/product-deal.php:26
+msgid "Deal of the week"
+msgstr ""
+
+#: patterns/product-deal.php:29
+msgid "Up to 40% off our favorites"
+msgstr ""
+
+#: patterns/product-deal.php:32
+msgid "Hand-picked by our team and only at this price while stock lasts. New deals every Monday."
+msgstr ""
+
+#: patterns/product-deal.php:37
+msgid "See all deals"
+msgstr ""
+
+#: patterns/template-my-account.php:20
+msgid "Manage your orders, addresses and account details in one place."
+msgstr ""
+
+#: patterns/contact-split.php:14
+msgid "Email"
+msgstr ""
+
+#: patterns/contact-split.php:15
+msgid "Phone"
+msgstr ""
+
+#: patterns/contact-split.php:15
+msgid "+1 (555) 010-2030"
+msgstr ""
+
+#: patterns/contact-split.php:16
+msgid "Address"
+msgstr ""
+
+#: patterns/contact-split.php:17
+msgid "Hours"
+msgstr ""
+
+#: patterns/contact-split.php:17
+msgid "Mon–Fri 9:00–18:00 · Sat 10:00–16:00"
+msgstr ""
+
+#: patterns/contact-split.php:27
+msgid "Visit or write"
+msgstr ""
+
+#: patterns/contact-split.php:30
+msgid "Come say hello"
+msgstr ""
+
+#: patterns/contact-split.php:33
+msgid "Questions about an order, a product or a partnership? We answer every message within one business day."
+msgstr ""
+
+#: patterns/page-faq.php:16
+msgid "Quick answers about orders, delivery, returns and your account."
+msgstr ""
+
+#: patterns/page-faq.php:22
+msgid "Orders & payment"
+msgstr ""
+
+#: patterns/page-faq.php:24
+msgid "All major credit and debit cards plus popular digital wallets. Payments are processed over an encrypted connection."
+msgstr ""
+
+#: patterns/page-faq.php:25
+msgid "Can I change or cancel my order?"
+msgstr ""
+
+#: patterns/page-faq.php:25
+msgid "Yes, until your order ships. Contact us with your order number as soon as possible."
+msgstr ""
+
+#: patterns/page-faq.php:26
+msgid "Do I need an account to order?"
+msgstr ""
+
+#: patterns/page-faq.php:26
+msgid "No. You can check out as a guest, or create an account to track orders and save addresses."
+msgstr ""
+
+#: patterns/page-faq.php:32
+msgid "Most orders ship within 1–2 business days and arrive within 3–5 business days."
+msgstr ""
+
+#: patterns/page-faq.php:33
+msgid "How much does shipping cost?"
+msgstr ""
+
+#: patterns/page-faq.php:33
+msgid "Shipping is free on orders over $50. Below that, the cost is shown at checkout before you pay."
+msgstr ""
+
+#: patterns/page-faq.php:34
+msgid "How do I track my order?"
+msgstr ""
+
+#: patterns/page-faq.php:34
+msgid "Use the tracking link in your shipping email, or enter your order ID and email on the Track order page."
+msgstr ""
+
+#: patterns/page-faq.php:40
+msgid "Unused items can be returned within 30 days of delivery for a full refund."
+msgstr ""
+
+#: patterns/page-faq.php:41
+msgid "How long do refunds take?"
+msgstr ""
+
+#: patterns/page-faq.php:41
+msgid "Refunds are issued to the original payment method within 5 business days of receiving your return."
+msgstr ""
+
+#: patterns/page-faq.php:45
+msgid "Your account"
+msgstr ""
+
+#: patterns/page-faq.php:47
+msgid "I forgot my password. What now?"
+msgstr ""
+
+#: patterns/page-faq.php:47
+msgid "Use \"Lost your password?\" on the login page and we will email you a reset link."
+msgstr ""
+
+#: patterns/page-faq.php:48
+msgid "How do I update my address?"
+msgstr ""
+
+#: patterns/page-faq.php:48
+msgid "Log in and go to My account > Addresses to edit your billing and shipping details."
+msgstr ""
+
+#: patterns/page-faq.php:55
+msgid "Still have a question?"
+msgstr ""
+
+#: patterns/page-faq.php:55
+msgid "Our team replies within one business day."
+msgstr ""
+
+#: patterns/newsletter-card.php:20
+msgid "Join the club"
+msgstr ""
+
+#: patterns/newsletter-card.php:23
+msgid "Members get more from every visit. Joining takes ten seconds and costs nothing."
+msgstr ""
+
+#: patterns/newsletter-card.php:41
+msgid "Become a member"
+msgstr ""
+
+#: patterns/hidden-no-results.php:13
+msgid "Sorry, nothing matched your search. Please try again with different keywords."
+msgstr ""
+
+#: patterns/category-mosaic.php:25
+msgid "Explore the store"
+msgstr ""
+
+#: patterns/funnel-upsell.php:18
+msgid "Wait! Your order is not complete yet"
+msgstr ""
+
+#: patterns/funnel-upsell.php:21
+msgid "Add this to the same order now at a special price. This offer is only on this page."
+msgstr ""
+
+#: patterns/about-mission.php:17
+msgid "Our mission"
+msgstr ""
+
+#: patterns/about-mission.php:20
+msgid "To make well-made, honest products easy to find, fair to buy and good to live with."
+msgstr ""
+
+#: patterns/about-mission.php:25
+msgid "Designed to last"
+msgstr ""
+
+#: patterns/about-mission.php:28
+msgid "Fairly priced"
+msgstr ""
+
+#: patterns/about-mission.php:31
+msgid "Responsibly made"
+msgstr ""
+
+#: patterns/about-story.php:31
+msgid "It started with one good idea."
+msgstr ""
+
+#: patterns/about-story.php:34
+msgid "We wanted everyday things that look beautiful, work well and last for years. We could not find them, so we started making them."
+msgstr ""
+
+#: patterns/about-story.php:37
+msgid "Today we are a small team of designers and makers working with trusted workshops. Every product is tested by us before it is sold to you, and we stand behind it long after."
+msgstr ""
+
+#: patterns/about-story.php:40
+msgid "Founder"
+msgstr ""
+
+#: functions.php:211
+msgid "Card"
+msgstr ""
+
+#: functions.php:218
+msgid "Sticky"
+msgstr ""
+
+#: functions.php:225 inc/settings.php:48 inc/settings.php:169
+msgid "Pill"
+msgstr ""
+
+#: functions.php:239
+msgid "Zoom on hover"
+msgstr ""
+
+#: functions.php:250
+msgid "Cartiva: Hero"
+msgstr ""
+
+#: functions.php:250
+msgid "Hero banners and the hero slider."
+msgstr ""
+
+#: functions.php:251
+msgid "Cartiva: Products"
+msgstr ""
+
+#: functions.php:251
+msgid "Product grids and carousels."
+msgstr ""
+
+#: functions.php:252
+msgid "Cartiva: Categories"
+msgstr ""
+
+#: functions.php:252
+msgid "Ways to show your shop categories."
+msgstr ""
+
+#: functions.php:253
+msgid "Cartiva: Blog"
+msgstr ""
+
+#: functions.php:253
+msgid "Blog and journal sections."
+msgstr ""
+
+#: functions.php:254
+msgid "Cartiva: Newsletter"
+msgstr ""
+
+#: functions.php:254
+msgid "Newsletter and sign-up sections."
+msgstr ""
+
+#: functions.php:255
+msgid "Cartiva: About"
+msgstr ""
+
+#: functions.php:255
+msgid "Brand story, numbers, values, team and timeline sections."
+msgstr ""
+
+#: functions.php:256
+msgid "Cartiva: Contact"
+msgstr ""
+
+#: functions.php:256
+msgid "Contact details, locations, hours and support sections."
+msgstr ""
+
+#: functions.php:257
+msgid "Cartiva: Landing"
+msgstr ""
+
+#: functions.php:257
+msgid "Sales page sections for a single product: hero, benefits, steps, comparison, guarantee, questions and order band."
+msgstr ""
+
+#: functions.php:271
+msgid "Cartiva: Shop"
+msgstr ""
+
+#: functions.php:272
+msgid "Store sections such as product grids, categories and promos."
+msgstr ""
+
+#: functions.php:278
+msgid "Cartiva: Starter homepages"
+msgstr ""
+
+#: functions.php:279
+msgid "Complete homepages for different kinds of stores."
+msgstr ""
+
+#: functions.php:285
+msgid "Cartiva: Pages"
+msgstr ""
+
+#: functions.php:286
+msgid "Complete page layouts: Contact, About, FAQ, Shipping & returns, Help center, Terms, Track order."
+msgstr ""
+
+#: functions.php:292
+msgid "Cartiva: Sections"
+msgstr ""
+
+#: functions.php:293
+msgid "General page sections."
+msgstr ""
+
+#: functions.php:389
+msgid "Search results"
+msgstr ""
+
+#: functions.php:390
+msgid "Searching…"
+msgstr ""
+
+#. translators: %s: Search query.
+#: functions.php:392
+msgid "No results for “%s”"
+msgstr ""
+
+#. translators: %s: Search query.
+#: functions.php:394
+msgid "See all results for “%s”"
+msgstr ""
+
+#: functions.php:395
+msgid "1 result found"
+msgstr ""
+
+#. translators: %d: Number of results.
+#: functions.php:397
+msgid "%d results found"
+msgstr ""
+
+#: functions.php:398
+msgid "Out of stock"
+msgstr ""
+
+#: functions.php:442
+msgid "carousel"
+msgstr ""
+
+#: functions.php:443
+msgid "slide"
+msgstr ""
+
+#. translators: 1: Slide number, 2: Number of slides.
+#: functions.php:445
+msgid "%1$s of %2$s"
+msgstr ""
+
+#: functions.php:446
+msgid "Previous"
+msgstr ""
+
+#: functions.php:447
+msgid "Next"
+msgstr ""
+
+#. translators: %s: Slide number.
+#: functions.php:449
+msgid "Go to slide %s"
+msgstr ""
+
+#: functions.php:450
+msgid "Featured"
+msgstr ""
+
+#: functions.php:451
+msgid "Products"
+msgstr ""
+
+#: functions.php:452
+msgid "Items"
+msgstr ""
+
+#: inc/settings.php:27
+msgid "Design"
+msgstr ""
+
+#: inc/settings.php:28
+msgid "Shape and width of the whole site. Colors and fonts are set in Appearance > Editor > Styles."
+msgstr ""
+
+#: inc/settings.php:31
+msgid "Corner style"
+msgstr ""
+
+#: inc/settings.php:35
+msgid "Sharp"
+msgstr ""
+
+#: inc/settings.php:36
+msgid "Soft (default)"
+msgstr ""
+
+#: inc/settings.php:37
+msgid "Rounded"
+msgstr ""
+
+#: inc/settings.php:39
+msgid "Corner radius of cards, images, fields and buttons."
+msgstr ""
+
+#: inc/settings.php:42
+msgid "Button shape"
+msgstr ""
+
+#: inc/settings.php:46
+msgid "Match corner style"
+msgstr ""
+
+#: inc/settings.php:47 inc/settings.php:170
+msgid "Square"
+msgstr ""
+
+#: inc/settings.php:52
+msgid "Layout width"
+msgstr ""
+
+#: inc/settings.php:56
+msgid "Use the Site Editor setting"
+msgstr ""
+
+#: inc/settings.php:57
+msgid "Narrow (1140px)"
+msgstr ""
+
+#: inc/settings.php:58
+msgid "Standard (1320px)"
+msgstr ""
+
+#: inc/settings.php:59
+msgid "Wide (1480px)"
+msgstr ""
+
+#: inc/settings.php:60
+msgid "Extra wide (1680px)"
+msgstr ""
+
+#: inc/settings.php:62
+msgid "Maximum width of wide sections such as product grids and the header."
+msgstr ""
+
+#: inc/settings.php:65
+msgid "Hover animations"
+msgstr ""
+
+#: inc/settings.php:68
+msgid "Lift cards and zoom images on hover"
+msgstr ""
+
+#: inc/settings.php:73
+msgid "Header"
+msgstr ""
+
+#: inc/settings.php:74
+msgid "Change the header layout itself in Appearance > Editor > Patterns > Header."
+msgstr ""
+
+#: inc/settings.php:77
+msgid "Sticky header"
+msgstr ""
+
+#: inc/settings.php:80
+msgid "Keep the header visible while scrolling"
+msgstr ""
+
+#: inc/settings.php:83
+msgid "Header shadow"
+msgstr ""
+
+#: inc/settings.php:86
+msgid "Add a soft shadow once the page scrolls"
+msgstr ""
+
+#: inc/settings.php:89
+msgid "Top bar"
+msgstr ""
+
+#: inc/settings.php:92
+msgid "Show the top bar above the header"
+msgstr ""
+
+#: inc/settings.php:95
+msgid "Live search"
+msgstr ""
+
+#: inc/settings.php:98
+msgid "Show suggestions in a dropdown while typing"
+msgstr ""
+
+#: inc/settings.php:101
+msgid "Live search results"
+msgstr ""
+
+#: inc/settings.php:113
+msgid "Site extras"
+msgstr ""
+
+#: inc/settings.php:114
+msgid "Small visitor features that work on every page."
+msgstr ""
+
+#: inc/settings.php:117
+msgid "Back to top button"
+msgstr ""
+
+#: inc/settings.php:120
+msgid "Show a button to scroll back to the top on long pages"
+msgstr ""
+
+#: inc/settings.php:123
+msgid "Dark mode switch"
+msgstr ""
+
+#: inc/settings.php:126
+msgid "Let visitors switch the site to dark colors from the header (their choice is remembered in their browser)"
+msgstr ""
+
+#: inc/settings.php:132
+msgid "Product cards in the shop, categories, search results and product sections."
+msgstr ""
+
+#: inc/settings.php:135
+msgid "Product card style"
+msgstr ""
+
+#: inc/settings.php:139
+msgid "Clean (default)"
+msgstr ""
+
+#: inc/settings.php:140
+msgid "Bordered"
+msgstr ""
+
+#: inc/settings.php:141
+msgid "Boxed"
+msgstr ""
+
+#: inc/settings.php:145
+msgid "Product image shape"
+msgstr ""
+
+#: inc/settings.php:149
+msgid "Square (1:1)"
+msgstr ""
+
+#: inc/settings.php:150
+msgid "Portrait (4:5)"
+msgstr ""
+
+#: inc/settings.php:151
+msgid "Tall (3:4)"
+msgstr ""
+
+#: inc/settings.php:152
+msgid "Landscape (4:3)"
+msgstr ""
+
+#: inc/settings.php:156
+msgid "Add to cart button"
+msgstr ""
+
+#: inc/settings.php:160
+msgid "Always visible"
+msgstr ""
+
+#: inc/settings.php:161
+msgid "Show on hover (desktop)"
+msgstr ""
+
+#: inc/settings.php:165
+msgid "Sale badge"
+msgstr ""
+
+#: inc/settings.php:176
+msgid "Product page"
+msgstr ""
+
+#: inc/settings.php:179
+msgid "Image gallery"
+msgstr ""
+
+#: inc/settings.php:183
+msgid "Slider with thumbnails below"
+msgstr ""
+
+#: inc/settings.php:184
+msgid "Slider with thumbnails on the left"
+msgstr ""
+
+#: inc/settings.php:185
+msgid "All images in a grid"
+msgstr ""
+
+#: inc/settings.php:189
+msgid "Image zoom"
+msgstr ""
+
+#: inc/settings.php:192
+msgid "Zoom into the product image on hover"
+msgstr ""
+
+#: inc/settings.php:195
+msgid "Full-screen gallery"
+msgstr ""
+
+#: inc/settings.php:198
+msgid "Open images full screen when they are clicked"
+msgstr ""
+
+#: inc/settings.php:201
+msgid "Payment methods"
+msgstr ""
+
+#: inc/settings.php:204
+msgid "Show the payment methods you have enabled in WooCommerce under the add to cart button"
+msgstr ""
+
+#: inc/settings.php:207
+msgid "Sticky product details"
+msgstr ""
+
+#: inc/settings.php:210
+msgid "Keep title, price and add to cart in view while scrolling the gallery"
+msgstr ""
+
+#: inc/settings.php:213
+msgid "Delivery and returns list"
+msgstr ""
+
+#: inc/settings.php:216
+msgid "Show the free delivery, returns and secure checkout list under the add to cart button"
+msgstr ""
+
+#: inc/settings.php:221
+msgid "Store extras"
+msgstr ""
+
+#: inc/settings.php:222
+msgid "Conversion and mobile features for your store. They only add small, deferred code to the pages that use them."
+msgstr ""
+
+#: inc/settings.php:225
+msgid "Sticky add to cart bar"
+msgstr ""
+
+#: inc/settings.php:228
+msgid "Show a bar with the product and an add to cart button when shoppers scroll past the button"
+msgstr ""
+
+#: inc/settings.php:231
+msgid "Second image on hover"
+msgstr ""
+
+#: inc/settings.php:234
+msgid "Show the first gallery image when hovering a product card"
+msgstr ""
+
+#: inc/settings.php:237
+msgid "Discount on sale badges"
+msgstr ""
+
+#: inc/settings.php:240
+msgid "Show the discount, for example -25%, instead of \"Sale\""
+msgstr ""
+
+#: inc/settings.php:243
+msgid "Sale countdown and low stock"
+msgstr ""
+
+#: inc/settings.php:246
+msgid "Show a countdown for scheduled sales and \"Only 3 left\" when stock is low"
+msgstr ""
+
+#: inc/settings.php:249
+msgid "Filters drawer on phones"
+msgstr ""
+
+#: inc/settings.php:252
+msgid "Open the shop sidebar filters in a slide-out panel on small screens"
+msgstr ""
+
+#: inc/settings.php:255
+msgid "Mobile bottom bar"
+msgstr ""
+
+#: inc/settings.php:258
+msgid "Show Shop, Search, Wishlist, Account and Cart shortcuts at the bottom of the screen on phones"
+msgstr ""
+
+#. translators: %s: number of items in the wishlist.
+#: inc/settings.php:263 inc/store-features.php:231 inc/wishlist.php:114 inc/wishlist.php:207 inc/wishlist.php:212
+msgid "Wishlist"
+msgstr ""
+
+#: inc/settings.php:264
+msgid "Used when a wishlist plugin is active: YITH WooCommerce Wishlist, TI WooCommerce Wishlist or WPC Smart Wishlist. Cartiva adds the heart icons and styling; the plugin saves the lists."
+msgstr ""
+
+#: inc/settings.php:267
+msgid "Header wishlist icon"
+msgstr ""
+
+#: inc/settings.php:270
+msgid "Show a heart icon with the item count next to the cart"
+msgstr ""
+
+#: inc/settings.php:273
+msgid "Heart buttons"
+msgstr ""
+
+#: inc/settings.php:276
+msgid "Show a heart button on product cards and next to add to cart on product pages"
+msgstr ""
+
+#: inc/settings.php:279
+msgid "Account menu"
+msgstr ""
+
+#: inc/settings.php:282
+msgid "Add \"Wishlist\" to the My Account menu when the plugin does not add it itself"
+msgstr ""
+
+#: inc/settings.php:287
+msgid "My Account"
+msgstr ""
+
+#: inc/settings.php:290
+msgid "Profile card"
+msgstr ""
+
+#: inc/settings.php:293
+msgid "Show the customer name and email above the account menu"
+msgstr ""
+
+#: inc/settings.php:296
+msgid "Dashboard tiles"
+msgstr ""
+
+#: inc/settings.php:299
+msgid "Show quick links to orders, addresses and account details on the dashboard"
+msgstr ""
+
+#: inc/settings.php:302
+msgid "Track order link"
+msgstr ""
+
+#: inc/settings.php:305
+msgid "Add \"Track order\" to the account menu (links to your Track order page, or to Orders if there is none)"
+msgstr ""
+
+#: inc/settings.php:390
+msgid "Settings were reset to their defaults."
+msgstr ""
+
+#: inc/settings.php:521 inc/settings.php:522 inc/settings.php:634
+msgid "Cartiva Settings"
+msgstr ""
+
+#. translators: %s: link to install plugins.
+#: inc/settings.php:576
+msgid "Install and activate WooCommerce (%s)."
+msgstr ""
+
+#: inc/settings.php:576 inc/settings.php:594
+msgid "find it here"
+msgstr ""
+
+#. translators: %s: link to the Site Editor.
+#: inc/settings.php:581
+msgid "Add your logo and pick a header and footer design in the %s."
+msgstr ""
+
+#: inc/settings.php:581
+msgid "Site Editor"
+msgstr ""
+
+#: inc/settings.php:585
+msgid "Create a page called \"Track order\" (slug track-order). Cartiva gives it the tracking form design automatically."
+msgstr ""
+
+#: inc/settings.php:589
+msgid "Create Contact, About, FAQ and Help center pages (slugs contact, about, faq, help-center) and insert the matching \"Cartiva: Pages\" pattern."
+msgstr ""
+
+#. translators: %s: link to install plugins.
+#: inc/settings.php:594
+msgid "Recommended: install the free Cartiva Commerce plugin for sales funnels, one-page order forms, upsells, order bumps, abandoned checkout recovery and a slide-out cart (%s). It is made for this theme, and the theme works fully without it."
+msgstr ""
+
+#: inc/settings.php:598
+msgid "Optional: install a free wishlist plugin (YITH WooCommerce Wishlist, TI WooCommerce Wishlist or WPC Smart Wishlist). Cartiva adds the hearts and styling."
+msgstr ""
+
+#. translators: 1: completed steps, 2: total steps.
+#: inc/settings.php:607
+msgid "Getting started (%1$s of %2$s done)"
+msgstr ""
+
+#: inc/settings.php:627
+msgid "Colors & fonts"
+msgstr ""
+
+#: inc/settings.php:628
+msgid "Header & footer designs"
+msgstr ""
+
+#: inc/settings.php:629
+msgid "Templates"
+msgstr ""
+
+#: inc/settings.php:630
+msgid "Pages"
+msgstr ""
+
+#: inc/settings.php:635
+msgid "Layout and behavior options for your store. Everything visual that can be edited block by block lives in the Site Editor:"
+msgstr ""
+
+#: inc/settings.php:643
+msgid "Settings sections"
+msgstr ""
+
+#: inc/settings.php:649
+msgid "Shop, product page, store extras, wishlist and account options appear here once WooCommerce is active."
+msgstr ""
+
+#: inc/settings.php:657
+msgid "Save settings"
+msgstr ""
+
+#: inc/settings.php:658
+msgid "Reset to defaults"
+msgstr ""
+
+#: inc/site-features.php:44 inc/site-features.php:105
+msgid "Dark mode"
+msgstr ""
+
+#: inc/site-features.php:58
+msgid "Back to top"
+msgstr ""
+
+#. translators: Short for days in a countdown, after a number.
+#: inc/site-features.php:95
+msgctxt "countdown days"
+msgid "d"
+msgstr ""
+
+#. translators: Short for hours in a countdown, after a number.
+#: inc/site-features.php:97
+msgctxt "countdown hours"
+msgid "h"
+msgstr ""
+
+#. translators: Short for minutes in a countdown, after a number.
+#: inc/site-features.php:99
+msgctxt "countdown minutes"
+msgid "m"
+msgstr ""
+
+#. translators: Short for seconds in a countdown, after a number.
+#: inc/site-features.php:101
+msgctxt "countdown seconds"
+msgid "s"
+msgstr ""
+
+#: inc/site-features.php:102
+msgid "Filters"
+msgstr ""
+
+#: inc/site-features.php:103
+msgid "Close filters"
+msgstr ""
+
+#: inc/site-features.php:104
+msgid "Light mode"
+msgstr ""
+
+#: inc/woocommerce.php:108
+msgid "Track, return or buy again"
+msgstr ""
+
+#: inc/woocommerce.php:109
+msgid "Check where your parcel is"
+msgstr ""
+
+#: inc/woocommerce.php:110
+msgid "Products you saved for later"
+msgstr ""
+
+#: inc/woocommerce.php:111
+msgid "Your digital products"
+msgstr ""
+
+#: inc/woocommerce.php:112
+msgid "Billing and shipping"
+msgstr ""
+
+#: inc/woocommerce.php:113
+msgid "Saved cards and wallets"
+msgstr ""
+
+#: inc/woocommerce.php:114
+msgid "Name, email and password"
+msgstr ""
+
+#: inc/woocommerce.php:140
+msgid "See what is new in store"
+msgstr ""
+
+#: inc/woocommerce.php:345
+msgid "We accept"
+msgstr ""
+
+#: inc/integrations.php:49
+msgid "Get more from Cartiva with the free Cartiva Commerce plugin"
+msgstr ""
+
+#: inc/integrations.php:50
+msgid "Sales funnels, one-page order forms for Cash on delivery, upsells, order bumps, abandoned checkout recovery and a slide-out cart, made to match this theme. Optional: the theme works fully without it."
+msgstr ""
+
+#: inc/integrations.php:52
+msgid "Find the plugin"
+msgstr ""
+
+#: inc/integrations.php:53
+msgid "Dismiss"
+msgstr ""
+
+#. translators: %s: discount percentage, for example 25.
+#: inc/store-features.php:124
+msgid "-%s%%"
+msgstr ""
+
+#: inc/store-features.php:165
+msgid "Sale ends in"
+msgstr ""
+
+#. translators: 1: days, 2: hours.
+#: inc/store-features.php:167
+msgid "%1$sd %2$sh"
+msgstr ""
+
+#. translators: %s: number of items left.
+#: inc/store-features.php:208
+msgid "Select options"
+msgstr ""
+
+#: inc/store-features.php:208
+msgid "Add to cart"
+msgstr ""
+
+#: inc/store-features.php:224
+msgid "Search"
+msgstr ""
+
+#: inc/store-features.php:225
+msgid "Account"
+msgstr ""
+
+#: inc/store-features.php:226
+msgid "Cart"
+msgstr ""
+
+#: inc/store-features.php:241
+msgid "Shortcuts"
+msgstr ""
+
+#: inc/header.php:38
+msgid "Need help?"
+msgstr ""
+
+#: inc/header.php:41
+msgid "Free shipping on orders over $50 · 30-day easy returns"
+msgstr ""
+
+#: inc/header.php:62 inc/header.php:157 inc/header.php:188
+msgctxt "search placeholder"
+msgid "Search products…"
+msgstr ""
+
+#: inc/header.php:112
+msgctxt "search placeholder"
+msgid "Search for products, brands and more…"
+msgstr ""
+
